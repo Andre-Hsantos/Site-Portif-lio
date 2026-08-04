@@ -1,0 +1,219 @@
+.container_projetos{
+    background-color: #F8F8FF;
+}
+
+
+#PROJETOS{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.work-progress-table {
+    width: 60%;
+}
+ 
+.work-progress-table td,
+.work-progress-table th {
+    font-family: sans-serif;
+    font-size: 14px;
+    letter-spacing: 0.3px;
+    padding: 15px 20px;
+    vertical-align: middle;
+}
+ 
+.work-progress-table .progress {
+    background-color: #f3f3f3;
+    box-shadow: none;
+    height: 10px;
+    margin-top: 7px;
+    overflow: visible !important;
+    border-radius: 0;
+    position: relative;
+}
+ 
+.work-progress-table td {
+    overflow: visible !important;
+    position: relative;
+}
+ 
+.work-progress-table .progress-bar {
+    box-shadow: none;
+    position: relative;
+    border-radius: 0;
+    overflow: visible !important;
+}
+ 
+.work-progress-table .progress-bar::after {
+    content: attr(data-label);
+    color: white;
+    font-size: 10px;
+    font-family: Roboto, sans-serif;
+    position: absolute;
+    right: 0;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    white-space: nowrap;
+    text-align: center;
+}
+ 
+.progress-bar[style*="width: 0%"] {
+    min-width: 3px;
+}
+ 
+.progress-bar.blue   { background: linear-gradient(to bottom, #5b9bd5, #3a7fc1); }
+.progress-bar.red    { background: linear-gradient(to bottom, #ff5959, #ff3b3b); }
+.progress-bar.purple { background: linear-gradient(to bottom, #9b59b6, #7d3c98); }
+.progress-bar.green  { background: linear-gradient(to bottom, #2ecc71, #27ae60); }
+ 
+.badge.bg-info      { background-color: #5b9bd5 !important; }
+.badge.bg-warning   { background-color: #f0a500 !important; color: white !important; }
+.badge.bg-danger    { background-color: #e74c3c !important; }
+.badge.bg-success   { background-color: #2ecc71 !important; }
+
+.hero_projetos{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width:500px;
+    height: 100%;
+}
+
+.hero_projetos{
+    width: 32%;
+}
+
+.hero_projetos h2{
+    font-size: 55px;
+}
+
+.hero_projetos p{
+    font-size: 25px;
+    margin-top: 30px;
+}
+
+@media (max-width: 980px) {
+    #PROJETOS {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero_projetos {
+        order: 1;  
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero_projetos h2 {
+        font-size: 35px;
+    }
+
+    .hero_projetos p {
+        font-size: 16px;
+    }
+
+    .work-progress-table {
+        order: 2;
+        width: 100%;
+        overflow-x: auto;
+    }
+}
+
+@media (min-width: 1920px) {
+    .work-progress-table td,
+    .work-progress-table th {
+        font-size: 18px;
+        padding: 20px 25px;
+    }
+
+    .work-progress-table .progress {
+        height: 14px;
+    }
+
+    .work-progress-table .progress-bar::after {
+        font-size: 13px;
+    }
+
+    .hero_projetos h2 {
+        font-size: 70px;
+    }
+
+    .hero_projetos p {
+        font-size: 30px;
+    }
+
+    .badge {
+        font-size: 14px !important;
+        padding: 8px 12px !important;
+    }
+}
+
+@media (min-width: 2560px) {
+    .work-progress-table td,
+    .work-progress-table th {
+        font-size: 24px;
+        padding: 28px 35px;
+    }
+
+    .work-progress-table .progress {
+        height: 18px;
+    }
+
+    .work-progress-table .progress-bar::after {
+        font-size: 16px;
+    }
+
+    .hero_projetos h2 {
+        font-size: 90px;
+    }
+
+    .hero_projetos p {
+        font-size: 38px;
+    }
+
+    .badge {
+        font-size: 18px !important;
+        padding: 10px 16px !important;
+    }
+}
+
+@media (min-width: 3200px) {
+    #PROJETOS{
+        padding-top: 90px;
+
+    }
+
+    .work-progress-table{
+         width: 75%;
+         
+    }
+
+    .work-progress-table td,
+    .work-progress-table th {
+        font-size: 32px;
+        padding: 38px 50px;
+    }
+
+    .work-progress-table .progress {
+        height: 25px;
+    }
+
+    .work-progress-table .progress-bar::after {
+        font-size: 20px;
+    }
+
+    .hero_projetos h2 {
+        font-size: 120px;
+    }
+
+    .hero_projetos p {
+        font-size: 50px;
+    }
+
+    .badge {
+        font-size: 24px !important;
+        padding: 14px 22px !important;
+    }
+}

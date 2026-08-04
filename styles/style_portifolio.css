@@ -1,0 +1,125 @@
+.container_portifolio{
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #F8F8FF;
+    
+}
+
+#PORTIFÓLIO{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #F8F8FF;
+    padding: 80px;   
+    gap: 40px;
+    min-height: 100vh;    
+}
+
+.hero_portifolio{
+    width: 32%;
+}
+
+.hero_portifolio h2{
+    font-size: 55px;
+}
+
+.hero_portifolio p{
+    font-size: 25px;
+    margin-top: 30px;
+}
+
+.video{
+    width: 70%;
+}
+
+.video iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: 0;
+    display: block;
+}
+
+@media (max-width: 980px) {
+    #PORTIFÓLIO {
+        flex-direction: column;
+        min-height: unset;
+        padding: 30px;
+        gap: 10px;
+        padding-bottom: 90px;
+        padding-top: 90px;
+    }
+
+    .hero_portifolio {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero_portifolio h2 {
+        font-size: 35px;
+        justify-content: center;
+    }
+
+    .hero_portifolio p {
+        font-size: 16px;
+        margin-top: 5px;
+        margin-bottom: 5px;
+    }
+
+    .video {
+        margin-top: 0;
+        width: 100%;
+    }
+}
+
+@media (max-width: 1600px) {
+    #PORTIFÓLIO {
+        min-height: unset;
+        padding-bottom: 200px;
+    }
+}
+
+@media (min-width: 1920px) {
+    #PORTIFÓLIO {
+        padding: 100px;
+    }
+
+    .hero_portifolio h2 {
+        font-size: 70px;
+    }
+
+    .hero_portifolio p {
+        font-size: 30px;
+    }
+}
+
+@media (min-width: 2560px) {
+    #PORTIFÓLIO {
+        padding: 120px;
+    }
+
+    .hero_portifolio h2 {
+        font-size: 90px;
+    }
+
+    .hero_portifolio p {
+        font-size: 38px;
+    }
+}
+
+@media (min-width: 3200px) {
+    #PORTIFÓLIO {
+        padding: 160px;
+    }
+
+    .hero_portifolio h2 {
+        font-size: 120px;
+    }
+
+    .hero_portifolio p {
+        font-size: 50px;
+    }
+}

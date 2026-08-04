@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Portifólio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="//maxcdn.bootstrapcdn.com/bootstrap/3.3.0/js/bootstrap.min.js"></script>
+  <script src="//code.jquery.com/jquery-1.11.1.min.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/bs-brain@2.0.4/utilities/bsb-overlay/bsb-overlay.css">
+  <link rel="stylesheet" href="https://unpkg.com/bs-brain@2.0.4/utilities/background/background.css">
+  <link rel="stylesheet" href="https://unpkg.com/bs-brain@2.0.4/utilities/margin/margin.css">
+  <link rel="stylesheet" href="https://unpkg.com/bs-brain@2.0.4/utilities/padding/padding.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css?family=Roboto:300,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Source+Serif+Pro:400,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/style_home.css">
+  <link rel="stylesheet" href="styles/style_sobre.css">
+  <link rel="stylesheet" href="styles/style_skills.css">
+  <link rel="stylesheet" href="styles/style_portifolio.css">
+  <link rel="stylesheet" href="styles/style_projetos.css">
+  <link rel="stylesheet" href="styles/style_contatos.css">
+  <link rel="stylesheet" href="styles/style_footer.css">
+  <link rel="stylesheet" href="styles/bootstrap.min.css">
+</head>
+<body>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+  <div class="container_home">
+    <section id="HOME">
+
+                <!--=============== Start Header Section  ===============-->
+<header class="speedyui speedyui-header speedyui-offcanvas position-absolute w-100">
+    <div class="main-nav">
+        <nav class="navbar navbar-expand-lg nav-bg py-4 py-lg-0">
+          <div class="container">
+              <div class="logo-wrapper">
+                  <a href="#"><img src="Imagens/AHS.png" class="logo" alt=""></a>
+              </div><!--.logo-wrapper-->
+            <div class="collapse navbar-collapse justify-content-center" id="navbarToggler">
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a class="nav-link active" aria-current="page" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#SOBRE">Sobre</a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link" href="#SKILLS">
+                  Skills
+                   </a>
+                  </a>
+                  <!-- ADICIONAR NO FUTURO---
+                  <ul class="dropdown-menu rounded-3 py-2">
+                      <li><a class="dropdown-item my-1" href="#">All Services</a></li>
+                      <li><a class="dropdown-item my-1" href="#">Digital Marketing</a></li>
+                      <li><a class="dropdown-item my-1" href="#">UX/UI Design</a></li>
+                      <li><a class="dropdown-item my-1" href="#">Web Development</a></li>
+                  </ul>
+                  -->
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link" href=#PORTIFÓLIO>
+                  Portifólio
+                  </a>
+                  <!--ADICIONAR FUTURO
+                  <ul class="dropdown-menu rounded-3 py-2">
+                      <li><a class="dropdown-item my-1" href="#">Portfolio</a></li>
+                      <li><a class="dropdown-item my-1" href="#">Pricing</a></li>
+                      <li><a class="dropdown-item my-1" href="#">FAQ's</a></li>
+                      <li><a class="dropdown-item my-1" href="#">Sign In</a></li>
+                      <li><a class="dropdown-item my-1" href="#">Sign Up</a></li>
+                  </ul>
+                  -->
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#PROJETOS">Projetos</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#CONTATOS">Contatos</a>
+                </li>
+              </ul> 
+            </div><!--.navbar-collapse-->
+            <ul class="nav-controls d-flex align-items-center ms-auto">
+                <li class="list-inline-item ms-xl-3 m-0">
+                    <a class="d-none d-lg-inline-block offcanvas-toggle" data-bs-toggle="offcanvas" href="#offcanvas" role="button" aria-controls="offcanvas">
+                        <span class="icon-wrapper">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"/>
+                              </svg>
+                        </span>
+                    </a><!--.for-desktop-->
+                    <a class="d-block d-lg-none offcanvas-toggle" data-bs-toggle="offcanvas" href="#offcanvas-mobile" role="button" aria-controls="offcanvas-mobile">
+                        <span class="icon-wrapper d-flex align-items-center justify-content-center position-relative rounded-pill overflow-hidden">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-list" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5z"/>
+                              </svg>
+                        </span>
+                    </a><!--.for-mobile-->
+                </li>
+            </ul>
+          </div><!--.container-->
+        </nav><!--.navbar-->
+    </div><!--.main-nav-->
+    <div class="offcanvas offcanvas-desktop offcanvas-end shadow border-0 d-none d-lg-block" data-bs-scroll="true" data-bs-backdrop="true" tabindex="-1" id="offcanvas" aria-labelledby="offcanvasLabel">
+        <div class="offcanvas-header justify-content-between px-4 px-md-5 py-0 my-5">
+            <img class="logo_2" src="Imagens/AHS.png" alt="">
+            <button type="button" class="btn-close rounded-pill bg-light shadow-none p-3" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body d-flex flex-column justify-content-between px-4 px-md-5 pt-0 pb-4">
+            <div>
+                <p class="border-bottom border-secondary border-opacity-25 pb-4 mb-4 text-secondary">Se a sua marca não chama atenção nos primeiros segundos, ela já perdeu. Hoje, ser bom não basta, ser lembrado é o mínimo. </p>
+                <div class="contact-wrapper border-bottom border-secondary border-opacity-25 pb-4 mb-4">
+                    <h2 class="fs-5 fw-semibold my-4">Entre em contato</h2>
+                    <div class="d-flex gap-3 mb-4">
+                        <span class="contact-icon d-inline-flex mt-1">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-envelope-fill" viewBox="0 0 16 16">
+                                <path d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414.05 3.555ZM0 4.697v7.104l5.803-3.558L0 4.697ZM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586l-1.239-.757Zm3.436-.586L16 11.801V4.697l-5.803 3.546Z"/>
+                              </svg>
+                        </span>
+                        <div>
+                            <span class="d-block opacity-75 mb-0">Email</span>
+                            <a href="#" class="text-decoration-none fw-semibold">andre.hsantos5513@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 mb-4 mt-1">
+                        <span class="contact-icon d-inline-flex">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-telephone-fill" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z"/>
+                            </svg>
+                        </span>
+                        <div>
+                            <span class="d-block opacity-75 mb-0">Telefone</span>
+                            <a href="#" class="text-decoration-none fw-semibold">(+55) 27 99908-0712</a>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 mb-4 mt-1">
+                        <span class="contact-icon d-inline-flex">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" class="bi bi-geo-alt-fill" viewBox="0 0 16 16">
+                                <path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10zm0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/>
+                              </svg>
+                        </span>
+                        <div>
+                            <span class="d-block opacity-75 mb-0">Localidade</span>
+                            <a href="#" class="text-decoration-none fw-semibold">Vila Velha, ES - BR</a>
+                        </div>
+                    </div>
+                </div><!--.contact-wrapper-->
+
+                <!-- MEXER MAIS TARDE
+                <ul class="social-listing d-flex align-items-center gap-3 list-unstyled mt-5">
+                    <li>
+                        <a class="d-flex align-items-center justify-content-center" href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-google" viewBox="0 0 16 16">
+                                <path d="M15.545 6.558a9.42 9.42 0 0 1 .139 1.626c0 2.434-.87 4.492-2.384 5.885h.002C11.978 15.292 10.158 16 8 16A8 8 0 1 1 8 0a7.689 7.689 0 0 1 5.352 2.082l-2.284 2.284A4.347 4.347 0 0 0 8 3.166c-2.087 0-3.86 1.408-4.492 3.304a4.792 4.792 0 0 0 0 3.063h.003c.635 1.893 2.405 3.301 4.492 3.301 1.078 0 2.004-.276 2.722-.764h-.003a3.702 3.702 0 0 0 1.599-2.431H8v-3.08h7.545z"/>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="d-flex align-items-center justify-content-center" href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-pinterest" viewBox="0 0 16 16">
+                                <path d="M8 0a8 8 0 0 0-2.915 15.452c-.07-.633-.134-1.606.027-2.297.146-.625.938-3.977.938-3.977s-.239-.479-.239-1.187c0-1.113.645-1.943 1.448-1.943.682 0 1.012.512 1.012 1.127 0 .686-.437 1.712-.663 2.663-.188.796.4 1.446 1.185 1.446 1.422 0 2.515-1.5 2.515-3.664 0-1.915-1.377-3.254-3.342-3.254-2.276 0-3.612 1.707-3.612 3.471 0 .688.265 1.425.595 1.826a.24.24 0 0 1 .056.23c-.061.252-.196.796-.222.907-.035.146-.116.177-.268.107-1-.465-1.624-1.926-1.624-3.1 0-2.523 1.834-4.84 5.286-4.84 2.775 0 4.932 1.977 4.932 4.62 0 2.757-1.739 4.976-4.151 4.976-.811 0-1.573-.421-1.834-.919l-.498 1.902c-.181.695-.669 1.566-.995 2.097A8 8 0 1 0 8 0z"/>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="d-flex align-items-center justify-content-center" href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-slack" viewBox="0 0 16 16">
+                                <path d="M3.362 10.11c0 .926-.756 1.681-1.681 1.681S0 11.036 0 10.111C0 9.186.756 8.43 1.68 8.43h1.682v1.68zm.846 0c0-.924.756-1.68 1.681-1.68s1.681.756 1.681 1.68v4.21c0 .924-.756 1.68-1.68 1.68a1.685 1.685 0 0 1-1.682-1.68v-4.21zM5.89 3.362c-.926 0-1.682-.756-1.682-1.681S4.964 0 5.89 0s1.68.756 1.68 1.68v1.682H5.89zm0 .846c.924 0 1.68.756 1.68 1.681S6.814 7.57 5.89 7.57H1.68C.757 7.57 0 6.814 0 5.89c0-.926.756-1.682 1.68-1.682h4.21zm6.749 1.682c0-.926.755-1.682 1.68-1.682.925 0 1.681.756 1.681 1.681s-.756 1.681-1.68 1.681h-1.681V5.89zm-.848 0c0 .924-.755 1.68-1.68 1.68A1.685 1.685 0 0 1 8.43 5.89V1.68C8.43.757 9.186 0 10.11 0c.926 0 1.681.756 1.681 1.68v4.21zm-1.681 6.748c.926 0 1.682.756 1.682 1.681S11.036 16 10.11 16s-1.681-.756-1.681-1.68v-1.682h1.68zm0-.847c-.924 0-1.68-.755-1.68-1.68 0-.925.756-1.681 1.68-1.681h4.21c.924 0 1.68.756 1.68 1.68 0 .926-.756 1.681-1.68 1.681h-4.21z"/>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="d-flex align-items-center justify-content-center" href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-twitter" viewBox="0 0 16 16">
+                                <path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z"/>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>-->
+                
+            </div>
+        </div><!--.offcanvas-body-->
+    </div><!--.offcanvas-desktop-->
+    <div class="offcanvas offcanvas-mobile offcanvas-end d-block d-lg-none" tabindex="-1" id="offcanvas-mobile" aria-labelledby="offcanvasLabel">
+            <div class="offcanvas-header justify-content-between px-4 px-md-5 py-0 mt-4 mb-5">
+                <img class="logo_2" src="Imagens/AHS.png" alt="">
+                <button type="button" class="btn-close bg-light rounded-pill shadow-none p-2" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+            </div>
+            <div class="offcanvas-body p-0 pb-4">
+                <ul class="offcanvas-listing list-unstyled">
+                    <li>
+                        <a class="nav-link fw-semibold p-3 px-4" href="#HOME">Home</a>
+                    </li>
+                    <li>
+                        <a class="nav-link fw-semibold p-3 px-4" href="#SOBRE">Sobre</a>
+                    </li>
+                    <li>
+                        <a class="nav-link fw-semibold p-3 px-4" href="#SKILLS">Skills</a>
+                    </li>
+
+                             <!--ADICIONAR FUTURO
+                            <span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chevron-down" viewBox="0 0 16 16">
+                                    <path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/>
+                                </svg>
+                            </span>
+                        </a>
+                       
+                        <ul class="collapse list-unstyled" id="services" data-bs-parent="#offcanvas">
+                            <li>
+                                <a class="nav-link fw-semibold ps-5 py-3" href="#">UI Designer</a>
+                            </li>
+                            <li>
+                                <a class="nav-link fw-semibold ps-5 py-3" href="#">Web Developer</a>
+                            </li>
+                            <li>
+                                <a class="nav-link fw-semibold ps-5 py-3" href="#">SEO Optimization</a>
+                            </li>
+                            <li>
+                                <a class="nav-link fw-semibold ps-5 py-3" href="#">Digital Marketing</a>
+                            </li>
+                        </ul>
+                        -->
+                    </li>
+                    <li>
+                        <a class="nav-link fw-semibold p-3 px-4" href="#PORTIFÓLIO">Portifólio</a>
+                    </li>
+                    <li>
+                        <a class="nav-link fw-semibold p-3 px-4" href="#PROJETOS">Projetos</a>
+                    </li>
+                    <li>
+                        <a class="nav-link fw-semibold p-3 px-4" href="#CONTATOS">Contatos</a>
+                    </li>
+                </ul><!--.offcanvas-listing-->
+                <!--MEXER MAIS TARDE
+                <ul class="social-listing d-flex align-items-center gap-3 list-unstyled mt-5 px-4">
+                    <li>
+                        <a class="d-flex align-items-center justify-content-center" href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-google" viewBox="0 0 16 16">
+                                <path d="M15.545 6.558a9.42 9.42 0 0 1 .139 1.626c0 2.434-.87 4.492-2.384 5.885h.002C11.978 15.292 10.158 16 8 16A8 8 0 1 1 8 0a7.689 7.689 0 0 1 5.352 2.082l-2.284 2.284A4.347 4.347 0 0 0 8 3.166c-2.087 0-3.86 1.408-4.492 3.304a4.792 4.792 0 0 0 0 3.063h.003c.635 1.893 2.405 3.301 4.492 3.301 1.078 0 2.004-.276 2.722-.764h-.003a3.702 3.702 0 0 0 1.599-2.431H8v-3.08h7.545z"/>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="d-flex align-items-center justify-content-center" href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-pinterest" viewBox="0 0 16 16">
+                                <path d="M8 0a8 8 0 0 0-2.915 15.452c-.07-.633-.134-1.606.027-2.297.146-.625.938-3.977.938-3.977s-.239-.479-.239-1.187c0-1.113.645-1.943 1.448-1.943.682 0 1.012.512 1.012 1.127 0 .686-.437 1.712-.663 2.663-.188.796.4 1.446 1.185 1.446 1.422 0 2.515-1.5 2.515-3.664 0-1.915-1.377-3.254-3.342-3.254-2.276 0-3.612 1.707-3.612 3.471 0 .688.265 1.425.595 1.826a.24.24 0 0 1 .056.23c-.061.252-.196.796-.222.907-.035.146-.116.177-.268.107-1-.465-1.624-1.926-1.624-3.1 0-2.523 1.834-4.84 5.286-4.84 2.775 0 4.932 1.977 4.932 4.62 0 2.757-1.739 4.976-4.151 4.976-.811 0-1.573-.421-1.834-.919l-.498 1.902c-.181.695-.669 1.566-.995 2.097A8 8 0 1 0 8 0z"/>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="d-flex align-items-center justify-content-center" href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-slack" viewBox="0 0 16 16">
+                                <path d="M3.362 10.11c0 .926-.756 1.681-1.681 1.681S0 11.036 0 10.111C0 9.186.756 8.43 1.68 8.43h1.682v1.68zm.846 0c0-.924.756-1.68 1.681-1.68s1.681.756 1.681 1.68v4.21c0 .924-.756 1.68-1.68 1.68a1.685 1.685 0 0 1-1.682-1.68v-4.21zM5.89 3.362c-.926 0-1.682-.756-1.682-1.681S4.964 0 5.89 0s1.68.756 1.68 1.68v1.682H5.89zm0 .846c.924 0 1.68.756 1.68 1.681S6.814 7.57 5.89 7.57H1.68C.757 7.57 0 6.814 0 5.89c0-.926.756-1.682 1.68-1.682h4.21zm6.749 1.682c0-.926.755-1.682 1.68-1.682.925 0 1.681.756 1.681 1.681s-.756 1.681-1.68 1.681h-1.681V5.89zm-.848 0c0 .924-.755 1.68-1.68 1.68A1.685 1.685 0 0 1 8.43 5.89V1.68C8.43.757 9.186 0 10.11 0c.926 0 1.681.756 1.681 1.68v4.21zm-1.681 6.748c.926 0 1.682.756 1.682 1.681S11.036 16 10.11 16s-1.681-.756-1.681-1.68v-1.682h1.68zm0-.847c-.924 0-1.68-.755-1.68-1.68 0-.925.756-1.681 1.68-1.681h4.21c.924 0 1.68.756 1.68 1.68 0 .926-.756 1.681-1.68 1.681h-4.21z"/>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a class="d-flex align-items-center justify-content-center" href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-twitter" viewBox="0 0 16 16">
+                                <path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z"/>
+                            </svg>
+                        </a>
+                    </li>
+                </ul><!--.social-listing-->
+                -->
+            </div><!--.offcanvas-body-->
+    </div><!--.offcanvas-mobile-->
+</header>      
+    
+        <div class="hero">
+            <div class="intro">
+                <h3 class="ola_eu">___ OLÁ, EU SOU </h3>
+                <h1> André <span class="henrique">Henrique</span> Santos</h1>
+                <p>Futuro <strong>Engenheiro de Software</strong>, movido por curiosidade e inovação. Estudante dedicado, em constante
+                busca por conhecimento, almejando um crescimento profissional e técnico na área de tecnologia.</p>
+
+                <a href="../curriculo_andre.pdf" download="Curriculo_Andre_Henrique.pdf">
+                  <button class="botao_1">DOWNLOAD CV</button>
+                </a>
+
+            </div> 
+            
+            <div class="foto_home">
+              <img src="Imagens/Foto foda1.png">
+            </div>
+
+        </div>
+
+        <div class="redeSocial">
+          <a href="https://www.instagram.com/andrehsyz/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/in/andré-henrique-428a9736a/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/Andre-Hsantos" target="_blank"><i class="fa-brands fa-github"></i></a>
+          <a href="https://x.com/hsantos_1355" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="https://wa.me/+5527999080712" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </section>
+    </div>
+
+    <div class="container_sobre">
+        <section id="SOBRE">
+
+            <div class="foto_sobre">
+                <img src="Imagens/foto formando pronta.png">
+            </div>
+
+            <div class="texto_sobre">
+                <h3>__Sobre Mim</h3>
+                   <p>
+                      Estudante de Engenharia de Software na UVV, com experiência em informática e vivência no mercado de trabalho. Já atuei profissionalmente, desenvolvendo disciplina, responsabilidade e foco em resultados concretos. Tenho facilidade em aprender rápido, resolver problemas e transformar demandas em soluções eficientes. 
+                      <br><br>Busco evolução constante nas áreas de tecnologia e desenvolvimento, unindo pensamento lógico, organização e comprometimento para gerar impacto real. Sou determinado, proativo e orientado a desempenho, sempre pronto para assumir desafios e crescer junto com a equipe e a empresa.
+                  </p>
+
+                   <div class="botao_audio">
+
+                        <a href="#CONTATOS">
+                            <button class="botao_2">CONTRATE-ME!</button>
+                        </a>
+
+                        <audio class="audio" controls>
+                            <source src="Videos e audios/Áudio sobre mim.m4a">
+                            <p>Seu navegador não suporta o elemento audio </p>
+                        </audio>
+
+                   </div>
+            </div>
+        </section>
+    </div> 
+
+    <div class="container_skills">
+      <section id="SKILLS">
+        <div class="caixa_skills">
+          <h2>Minhas Skills</h2>
+
+            <div class="icones_maestria">
+              <ul>
+                <div class="seçao_skl_1">
+                  <li> <i class="fa-brands fa-html5"></i> <span>HTML 5</span>
+                  <br><progress class="barra" value="80" max="100">80%</progress></li>
+
+                  <li> <i class="fa-brands fa-css3-alt"></i> <span>CSS 3</span>
+                  <br><progress class="barra" value="80" max="100">80%</progress></li>
+                                            
+                  <li> <i class="fa-brands fa-github"></i> <span>Git / Git Hub</span>
+                  <br><progress class="barra" value="35" max="100">35%</progress></li>
+
+                  <li> <i class="fa-brands fa-bootstrap"></i> <span>Bootstrap</span>
+                  <br><progress class="barra" value="80" max="100">80%</progress></li>
+                </div>
+
+                <div class="seçao_skl_2">
+                  <li> <i class="fa-brands fa-js"></i> <span>Java Script</span>
+                  <br><progress class="barra" value="10" max="100">10%</progress></li>
+
+                  <li> <i class="fa-brands fa-python"></i> <span>Python</span>
+                  <br><progress class="barra" value="10" max="100">10%</progress></li>
+
+                  <li> <i class="fa-brands fa-java"></i> <span>Java</span>
+                  <br><progress class="barra" value="10" max="100">10%</progress></li>
+
+                  <li> <i class="fa-solid fa-database"></i> <span>My SQL</span>
+                  <br><progress class="barra" value="40" max="100">40%</progress></li>
+                </div>
+              </ul>                             
+            </div>
+      </section>
+    </div>
+
+    <div class="container_portifólio">
+
+        <section id="PORTIFÓLIO">
+            <div class="hero_portifolio">
+                <h2>Meu primeiro projeto!</h2>
+
+                <p>Este foi o protótipo desse site. Como podem ver, 
+                    estou buscando melhorar e aprimorar este projeto.</p>
+           
+            </div>
+
+            <div class="video">
+                <iframe 
+                      src="https://www.youtube.com/embed/7vYe3eKmy5c"
+                      title="Meu primeiro projeto"
+                      allowfullscreen
+                      frameborder="0">
+                </iframe>
+              </div>
+        </section>
+    </div>
+
+    <div class="container_projetos">
+        <section id="PROJETOS">
+
+            <div class="work-progress-table">
+        <table class="table table-bordered">
+            <thead class="table-light">
+                <tr>
+                    <th>Projeto</th>
+                    <th>Descrição</th>
+                    <th>Ferramentas</th>
+                    <th style="width:25%">Progresso</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Site Portifólio</td>
+                    <td>Site pessoal chamativo e interativo.</td>
+                    <td>HTML, CSS, JS, Bootstrap</td>
+                    <td>
+                        <div class="progress">
+                            <div class="progress-bar blue" role="progressbar" style="width: 80%" data-label="80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                            </div>
+                        </div>
+                    </td>
+                    <td><span class="badge bg-info">Em andamento</span></td>
+                </tr>
+                <tr>
+                    <td>Site da LOUD</td>
+                    <td>Página web mostrando a última vitória do time.</td>
+                    <td>HTML, CSS</td>
+                    <td>
+                        <div class="progress">
+                            <div class="progress-bar red" role="progressbar" style="width: 40%" data-label="40%" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100">
+                            </div>
+                        </div>
+                    </td>
+                    <td><span class="badge bg-warning">Suspenso</span></td>
+                </tr>
+                <tr>
+                    <td>Software financeiro</td>
+                    <td>Software de organização financeira.</td>
+                    <td>Python, HTML, CSS</td>
+                    <td>
+                        <div class="progress">
+                            <div class="progress-bar purple" role="progressbar" style="width: 0%" data-label="0%" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+                            </div>
+                        </div>
+                    </td>
+                    <td><span class="badge bg-danger">A fazer</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+                    <div class="hero_projetos">
+                        <h2>Futuros projetos!</h2>
+                        <p>Estes são alguns projetos que pretendo ou já estou fazendo. Espero adicionar o seu a essa lista</p>
+                    </div>
+        </section>
+    </div>
+
+    <div class="container_contato">
+        <section id="CONTATOS">
+            <section class="py-3 py-md-5 py-xl-8">
+  <div class="container">
+  </div>
+  <div class="container">
+    <div class="row">
+      <div class="col-12">
+        <div class="card border border-dark rounded shadow-sm overflow-hidden">
+          <div class="card-body p-0">
+            <div class="row gy-3 gy-md-4 gy-lg-0">
+              <div class="col-12 col-lg-6 bsb-overlay background-position-center background-size-cover" style="--bsb-overlay-opacity: 0.7; background-image: url('./assets/img/contact-img-1.webp');">
+                <div class="row align-items-lg-center justify-content-center h-100">
+                  <div class="col-11 col-xl-10">
+                    <div class="contact-info-wrapper py-4 py-xl-5">
+                      <h2 class="h1 mb-3 text-light">Entre em contato</h2>
+                      <p class="lead fs-4 text-light opacity-75 mb-4 mb-xxl-5">Vamos criar algo novo, diferente e mais signicativo? Ou tornar as coisas mais visuais e conceituais? Basta dizer "Olá!"</p>
+                      <div class="d-flex mb-4 mb-xxl-5">
+                        <div class="me-4 text-primary">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-geo" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd" d="M8 1a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM4 4a4 4 0 1 1 4.5 3.969V13.5a.5.5 0 0 1-1 0V7.97A4 4 0 0 1 4 3.999zm2.493 8.574a.5.5 0 0 1-.411.575c-.712.118-1.28.295-1.655.493a1.319 1.319 0 0 0-.37.265.301.301 0 0 0-.057.09V14l.002.008a.147.147 0 0 0 .016.033.617.617 0 0 0 .145.15c.165.13.435.27.813.395.751.25 1.82.414 3.024.414s2.273-.163 3.024-.414c.378-.126.648-.265.813-.395a.619.619 0 0 0 .146-.15.148.148 0 0 0 .015-.033L12 14v-.004a.301.301 0 0 0-.057-.09 1.318 1.318 0 0 0-.37-.264c-.376-.198-.943-.375-1.655-.493a.5.5 0 1 1 .164-.986c.77.127 1.452.328 1.957.594C12.5 13 13 13.4 13 14c0 .426-.26.752-.544.977-.29.228-.68.413-1.116.558-.878.293-2.059.465-3.34.465-1.281 0-2.462-.172-3.34-.465-.436-.145-.826-.33-1.116-.558C3.26 14.752 3 14.426 3 14c0-.599.5-1 .961-1.243.505-.266 1.187-.467 1.957-.594a.5.5 0 0 1 .575.411z" />
+                          </svg>
+                        </div>
+                        <div>
+                          <h4 class="mb-3 text-light">Endereço</h4>
+                          <address class="mb-0 text-light opacity-75">Vila Velha - ES, Brasil</address>
+                        </div>
+                      </div>
+                      <div class="row mb-4 mb-xxl-5">
+                        <div class="col-12 col-xxl-6">
+                          <div class="d-flex mb-4 mb-xxl-0">
+                            <div class="me-4 text-primary">
+                              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-telephone-outbound" viewBox="0 0 16 16">
+                                <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511zM11 .5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-1 0V1.707l-4.146 4.147a.5.5 0 0 1-.708-.708L14.293 1H11.5a.5.5 0 0 1-.5-.5z" />
+                              </svg>
+                            </div>
+                            <div>
+                              <h4 class="mb-3 text-light">Telefone</h4>
+                              <p class="mb-0">
+                                <a class="link-light link-opacity-75 link-opacity-100-hover text-decoration-none" href="tel:+15057922430">(+55) 27 99908-0712</a>
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="col-12 col-xxl-6">
+                          <div class="d-flex mb-0">
+                            <div class="me-4 text-primary">
+                              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-envelope-at" viewBox="0 0 16 16">
+                                <path d="M2 2a2 2 0 0 0-2 2v8.01A2 2 0 0 0 2 14h5.5a.5.5 0 0 0 0-1H2a1 1 0 0 1-.966-.741l5.64-3.471L8 9.583l7-4.2V8.5a.5.5 0 0 0 1 0V4a2 2 0 0 0-2-2H2Zm3.708 6.208L1 11.105V5.383l4.708 2.825ZM1 4.217V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v.217l-7 4.2-7-4.2Z" />
+                                <path d="M14.247 14.269c1.01 0 1.587-.857 1.587-2.025v-.21C15.834 10.43 14.64 9 12.52 9h-.035C10.42 9 9 10.36 9 12.432v.214C9 14.82 10.438 16 12.358 16h.044c.594 0 1.018-.074 1.237-.175v-.73c-.245.11-.673.18-1.18.18h-.044c-1.334 0-2.571-.788-2.571-2.655v-.157c0-1.657 1.058-2.724 2.64-2.724h.04c1.535 0 2.484 1.05 2.484 2.326v.118c0 .975-.324 1.39-.639 1.39-.232 0-.41-.148-.41-.42v-2.19h-.906v.569h-.03c-.084-.298-.368-.63-.954-.63-.778 0-1.259.555-1.259 1.4v.528c0 .892.49 1.434 1.26 1.434.471 0 .896-.227 1.014-.643h.043c.118.42.617.648 1.12.648Zm-2.453-1.588v-.227c0-.546.227-.791.573-.791.297 0 .572.192.572.708v.367c0 .573-.253.744-.564.744-.354 0-.581-.215-.581-.8Z" />
+                              </svg>
+                            </div>
+                            <div>
+                              <h4 class="mb-3 text-light">E-Mail</h4>
+                              <p class="mb-0">
+                                <a class="link-light link-opacity-75 link-opacity-100-hover text-decoration-none" href="mailto:andre.hsantos5513@gmail.com">andre.hsantos5513@gmail.com</a>
+                              </p>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="d-flex">
+                        <div class="me-4 text-primary">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-alarm" viewBox="0 0 16 16">
+                            <path d="M8.5 5.5a.5.5 0 0 0-1 0v3.362l-1.429 2.38a.5.5 0 1 0 .858.515l1.5-2.5A.5.5 0 0 0 8.5 9V5.5z" />
+                            <path d="M6.5 0a.5.5 0 0 0 0 1H7v1.07a7.001 7.001 0 0 0-3.273 12.474l-.602.602a.5.5 0 0 0 .707.708l.746-.746A6.97 6.97 0 0 0 8 16a6.97 6.97 0 0 0 3.422-.892l.746.746a.5.5 0 0 0 .707-.708l-.601-.602A7.001 7.001 0 0 0 9 2.07V1h.5a.5.5 0 0 0 0-1h-3zm1.038 3.018a6.093 6.093 0 0 1 .924 0 6 6 0 1 1-.924 0zM0 3.5c0 .753.333 1.429.86 1.887A8.035 8.035 0 0 1 4.387 1.86 2.5 2.5 0 0 0 0 3.5zM13.5 1c-.753 0-1.429.333-1.887.86a8.035 8.035 0 0 1 3.527 3.527A2.5 2.5 0 0 0 13.5 1z" />
+                          </svg>
+                        </div>
+                        <div>
+                          <h4 class="mb-3 text-light">Opening Hours</h4>
+                          <div class="d-flex mb-1">
+                            <p class="text-light fw-bold mb-0 me-5">Segunda - Sexta</p>
+                            <p class="text-light opacity-75 mb-0">13hrs - 20hrs</p>
+                          </div>
+                          <div class="d-flex">
+                            <p class="text-light fw-bold mb-0 me-5">Sábado - Domingo</p>
+                            <p class="text-light opacity-75 mb-0">9hrs - 17hrs</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-12 col-lg-6">
+                <div class="row align-items-lg-center h-100">
+                  <div class="col-12">
+                   <form id="contact-form">
+                      <div class="row gy-4 gy-xl-5 p-4 p-xl-5">
+                        <div class="col-12">
+                          <label for="fullname" class="form-label">Nome Completo <span class="text-danger">*</span></label>
+                         <input type="text" class="form-control" id="fullname" name="name" value="" required>
+                        </div>
+                        <div class="col-12 col-md-6">
+                          <label for="email" class="form-label">Email <span class="text-danger">*</span></label>
+                          <div class="input-group">
+                            <span class="input-group-text">
+                              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
+                                <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4Zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2Zm13 2.383-4.708 2.825L15 11.105V5.383Zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741ZM1 11.105l4.708-2.897L1 5.383v5.722Z" />
+                              </svg>
+                            </span>
+                            <input type="email" class="form-control" id="email" name="email" value="" required>
+                          </div>
+                        </div>
+                        <div class="col-12 col-md-6">
+                          <label for="phone" class="form-label">Número de Telefone</label>
+                          <div class="input-group">
+                            <span class="input-group-text">
+                              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-telephone" viewBox="0 0 16 16">
+                                <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.678.678 0 0 0 .178.643l2.457 2.457a.678.678 0 0 0 .644.178l2.189-.547a1.745 1.745 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.634 18.634 0 0 1-7.01-4.42 18.634 18.634 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877L1.885.511z" />
+                              </svg>
+                            </span>
+                            <input type="tel" class="form-control" id="phone" name="phone" value="">
+                          </div>
+                        </div>
+                        <div class="col-12">
+                          <label for="subject" class="form-label">Assunto <span class="text-danger">*</span></label>
+                          <input type="text" class="form-control" id="subject" name="subject" value="" required>
+                        </div>
+                        <div class="col-12">
+                          <label for="message" class="form-label">Menssagem <span class="text-danger">*</span></label>
+                          <textarea class="form-control" id="message" name="message" rows="3" required></textarea>
+                        </div>
+                        <div class="col-12">
+                          <div class="d-grid">
+                            <button class="btn btn-primary btn-lg" type="submit">Enviar</button>
+                          </div>
+                        </div>
+                      </div>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+        </section>
+    </div>
+
+    <div class="container_footer">
+    <footer class="footer-16371">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-md-9 text-center">
+            <div class="footer-site-logo mb-4">
+              <a href="#"><img src="Imagens/AHS.png"></a>
+            </div>
+            <ul class="list-unstyled nav-links mb-5">
+              <li><a href="#HOME">Home</a></li>
+              <li><a href="#SOBRE">Sobre</a></li>
+              <li><a href="#SKILLS">Skills</a></li>
+              <li><a href="#PORTIFÓLIO">Portifólio</a></li>
+              <li><a href="#PROJETOS">Projetos</a></li>
+              <li><a href="#CONTATOS">Contatos</a></li>
+            </ul>
+
+            <div class="social mb-4">
+              <h3>Entre em contato!</h3>
+              <ul class="list-unstyled">
+                <li class="in"><a href="https://www.instagram.com/andrehsyz/" target="_blank"><span class="fa-brands fa-instagram"></i></span></a></li>
+                <li class="lin"><a href="https://www.linkedin.com/in/andré-henrique-428a9736a/" target="_blank"><span class="fa-brands fa-linkedin-in"></i></span></a></li>
+                <li class="git"><a href="https://github.com/Andre-Hsantos" target="_blank"><span class="fa-brands fa-github"></i></span></a></li>
+                <li class="tw"><a href="https://x.com/hsantos_1355" target="_blank"><span class="fa-brands fa-x-twitter"></i></span></a></li>
+                <li class="zap"><a href="https://wa.me/+5527999080712" target="_blank"><span class="fa-brands fa-whatsapp"></span></a></li>
+              </ul>
+            </div>
+
+            <div class="copyright">
+              <p class="mb-0"><small>&copy; André Henrique Santos. All Rights Reserved.</small></p>
+            </div>
+
+            <p class="mb-0"><small>Visitas: <span id="contador-visitas"></span></small></p>
+
+          </div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script> 
+<script src="emailjs.js"></script>  
+<script src="contador.js"></script>
+</body>
+</html>

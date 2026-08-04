@@ -1,0 +1,684 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+.container_home{
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    width: 100%;  
+    background-image: url(../Imagens/Background.jpg);
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100;300;400;500;600;700;800;900&display=swap");
+
+
+header{
+    display: block;
+}
+
+.logo{
+    width: 70px;
+}
+
+.logo_2{
+    width: 70px;
+}
+
+.speedyui {
+  --su-primary-color: var(--bs-primary);
+  --su-secondary-color: #b65cf9;
+  --su-nav-link-color:var(--bs-dark);
+  font-family: "Inter", sans-serif;
+}
+.speedyui .speedyui-btn {
+  transform: translateY(0px);
+  transition: all 0.3s;
+  background-color: var(--su-primary-color);
+  color: var(--bs-white);
+}
+.speedyui .speedyui-btn:hover {
+  transform: translateY(5px);
+}
+
+.speedyui-header {
+  z-index: 9;
+}
+.speedyui-header ul, .speedyui-header ol, .speedyui-header p, .speedyui-header h1, .speedyui-header h2, .speedyui-header h3, .speedyui-header h4, .speedyui-header h5, .speedyui-header h6, .speedyui-header figure {
+  margin: 0;
+  padding: 0;
+}
+.speedyui-header ul.navbar-nav li.nav-item {
+  margin: 0 1.25rem;
+}
+@media (min-width: 1200px) {
+  .speedyui-header ul.navbar-nav li.nav-item {
+    margin: 0 1.85rem;
+  }
+}
+
+.speedyui-header ul.navbar-nav li.nav-item a.nav-link {
+  color: var(--su-nav-link-color);
+  padding: 2rem 0;
+  font-size: 0.9rem;
+  font-weight: 500;
+  position: relative;
+}
+.speedyui-header ul.navbar-nav li.nav-item a.nav-link:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 24px;
+  width: 100%;
+  border-bottom: 2px solid var(--su-primary-color);
+  transform: scaleX(0);
+  transition: all 0.5s ease;
+}
+.speedyui-header ul.navbar-nav li.nav-item a.nav-link.active:before {
+  transform: scaleX(1);
+}
+.speedyui-header ul.navbar-nav li.nav-item a.nav-link.active::after {
+  border-color: var(--bs-dark);
+}
+.speedyui-header ul.navbar-nav li.nav-item a.nav-link:hover:before {
+  transform: scaleX(1);
+}
+.speedyui-header ul.navbar-nav li.nav-item a.nav-link:hover:after {
+  border-color: var(--su-nav-link-color);
+}
+.speedyui-header ul.navbar-nav li.nav-item:last-of-type a.nav-link {
+  margin-right: 0;
+  padding-right: 0;
+}
+.speedyui-header ul.navbar-nav li.nav-item:first-of-type a.nav-link {
+  margin-left: 0;
+  padding-left: 0;
+}
+.speedyui-header ul.navbar-nav .dropdown-menu {
+  border-radius: 0;
+  box-shadow: 0 0px 10px rgba(37, 37, 37, 0.12);
+  margin: 0;
+  background: #fff;
+  border: none;
+  transition: all 0.3s;
+  top: 115% !important;
+  z-index: 9;
+}
+.speedyui-header ul.navbar-nav .dropdown-menu a.dropdown-item {
+  padding: 0.35rem 1rem;
+  transition: all 0.3s;
+  font-size: 0.9rem;
+  color: var(--su-nav-link-color);
+  font-weight: 500;
+}
+.speedyui-header ul.navbar-nav .dropdown-menu a.dropdown-item:after {
+  border-color: var(--su-nav-link-color);
+}
+.speedyui-header ul.navbar-nav .dropdown-menu a.dropdown-item:hover {
+  padding-left: 1.5rem;
+  color: var(--su-primary-color);
+}
+.speedyui-header ul.navbar-nav .dropdown-menu a.dropdown-item:hover:after {
+  border-color: var(--su-primary-color);
+}
+.speedyui-header ul.navbar-nav .dropdown-menu a.dropdown-item.active {
+  color: var(--su-primary-color);
+}
+.speedyui-header ul.navbar-nav .dropdown-toggle:after {
+  border-color: var(--su-nav-link-colork);
+  box-sizing: border-box;
+  height: 0.4em;
+  width: 0.4em;
+  border-style: solid;
+  border-width: 0px 1px 1px 0px;
+  transform: rotate(45deg);
+  transition: all 0.3s;
+  margin-left: 0.355em;
+}
+.speedyui-header ul.nav-controls li {
+  color: var(--su-nav-link-color);
+  transition: all 0.3s;
+}
+.speedyui-header ul.nav-controls li:hover {
+  color: var(--su-primary-color);
+}
+.speedyui-header .offcanvas-toggle .icon-wrapper {
+  z-index: 0;
+  color: var(--bs-dark);
+  transition: all 0.3s;
+}
+.speedyui-header .offcanvas-toggle:hover .icon-wrapper {
+  color: var(--su-primary-color);
+}
+.speedyui-header .offcanvas-toggle:hover .icon-wrapper:before {
+  opacity: 1;
+}
+@media screen and (min-width: 992px) {
+  .speedyui-header .dropdown .dropdown-menu {
+    opacity: 0;
+    visibility: hidden;
+    display: block;
+    min-width: 12em;
+  }
+  .speedyui-header .dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    top: 100% !important;
+  }
+}
+
+.speedyui-offcanvas {
+  --su-width: 100%;
+  --bs-border-color: #3b3838;
+}
+.speedyui-offcanvas .btn-close {
+  transition: all ease 0.4s;
+}
+.speedyui-offcanvas .btn-close:hover {
+  transform: rotate(90deg);
+}
+.speedyui-offcanvas .offcanvas {
+  transition: all 0.6s cubic-bezier(0.77, 0, 0.175, 1);
+  overflow-y: auto;
+}
+.speedyui-offcanvas .offcanvas.offcanvas-desktop {
+  width: var(--su-width);
+}
+@media (min-width: 768px) {
+  .speedyui-offcanvas .offcanvas.offcanvas-desktop {
+    --su-width: 445px;
+  }
+}
+.speedyui-offcanvas .offcanvas.offcanvas-desktop .offcanvas-body p {
+  font-size: 1.125rem;
+}
+.speedyui-offcanvas .offcanvas.offcanvas-desktop .contact-wrapper .contact-icon {
+  cursor: pointer;
+  color: var(--su-primary-color);
+}
+.speedyui-offcanvas .offcanvas.offcanvas-desktop .contact-wrapper a {
+  color: var(--bs-dark);
+}
+.speedyui-offcanvas .offcanvas.offcanvas-desktop .contact-wrapper a:hover {
+  color: var(--su-primary-color);
+}
+.speedyui-offcanvas .offcanvas.offcanvas-mobile {
+  --su-secondary-color: var(--bs-dark);
+  color: var(--bs-white);
+  border: none;
+}
+.speedyui-offcanvas .offcanvas.offcanvas-mobile ul.offcanvas-listing li a {
+  border-bottom: 1px solid #ededed;
+  color: var(--bs-dark);
+  transition: color 0.3s ease;
+}
+.speedyui-offcanvas .offcanvas.offcanvas-mobile ul.offcanvas-listing li a:hover {
+  color: var(--su-primary-color);
+}
+.speedyui-offcanvas .offcanvas.offcanvas-mobile ul.offcanvas-listing li a span {
+  transform: rotate(180deg);
+  transition: transform 0.3s ease;
+}
+.speedyui-offcanvas .offcanvas.offcanvas-mobile ul.offcanvas-listing li a.collapsed span {
+  transform: rotate(0deg);
+}
+.speedyui-offcanvas .offcanvas.offcanvas-mobile ul.offcanvas-listing li:last-of-type a {
+  border-bottom: 0;
+}
+.speedyui-offcanvas .offcanvas.offcanvas-mobile ul.offcanvas-listing .collapse li a {
+  border-bottom: 1px solid #ededed;
+}
+.speedyui-offcanvas .social-listing li a {
+  width: 50px;
+  height: 50px;
+  border-radius: 50rem;
+  color: var(--bs-dark);
+  background-color: var(--bs-light);
+  transition: 300ms ease-in;
+}
+.speedyui-offcanvas .social-listing li a:hover {
+  background-color: var(--su-primary-color);
+  color: var(--bs-white);
+}
+  
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 60px;
+
+    img{
+        width: 650px;
+    }
+}
+
+.intro{
+    padding-left: 40px;
+    display: flex;
+    flex-direction: column;
+
+       h1{
+        margin: 0;
+        font-size: 65px;
+        font-family: sans-serif;
+        color: #3e4454;
+          
+
+       .henrique{
+            color: #717895;
+            font-size: 65px;
+        }
+    
+       }
+
+        .ola_eu{
+           font-family: sans-serif;
+           font-size: 15px;
+           color: #3e4454;
+        }
+
+        p{
+          width: auto;
+          max-width: 675px;
+          font-size: 13px;
+          font-family: sans-serif;
+          letter-spacing: 0.5px;
+          color: #3e4454;
+          line-height: 20px;
+          text-align: justify;
+          text-justify: inter-word;
+          margin-bottom: 80px;
+        }
+
+        strong{
+            color: rgba(0, 0, 0, 0.803);
+        }
+            
+}
+
+.botao_1{
+    margin-top: auto;
+    gap: 20px;
+    width: 160px;
+    height: 40px;
+    cursor: pointer;
+    background-color: #3e4356;
+    color: white;
+    font-weight: 500;
+    font-size: 14px;
+    border: 2px solid transparent;
+    letter-spacing: 1.5px;
+    transition: 0.8s;
+    }
+
+.botao_1:hover{
+    background-color: rgb(225, 229, 241);
+    transition: 0.8s;
+    border: 2px solid;
+    color: black;
+    }
+
+
+.foto_home{
+    padding-right: 30px;
+    filter: grayscale(70%);
+    transition: 0.5s;
+    }
+
+.foto_home:hover{
+    filter: grayscale(0%);
+    transition: 0.5s;
+    }
+
+div.redeSocial{
+    width: auto;
+    max-width: 180px;
+    align-items: flex-end;
+    justify-content: center;
+    display: flex;
+    gap: 20px;
+}
+div.redeSocial a{
+    color: #3e4454;
+    transition: 0.5s;
+    font-size: 15px;
+    display: inline-flex; 
+    align-items: center;
+}
+div.redeSocial a:hover{
+    color: black;
+    transform: scale(1.35);   
+    transition: 0.5s;
+ }
+
+@media (max-width: 992px) {
+    .hero {
+        padding-top: 100px;
+    }
+
+    .hero img {
+        width: 400px;
+    }
+
+    .intro h1 {
+        font-size: 45px;
+    }
+
+    .intro .henrique {
+        font-size: 45px;
+    }
+
+    .botao_1{
+      margin-bottom: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding-top: 100px;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 80px;
+        padding-bottom: 40px;
+        text-align: center;
+        min-height: unset;
+    }
+
+    .foto_home {
+        order: 3;
+        padding-right: 0;
+        width: 70%;
+        max-width: 560px;
+    }
+
+    .foto_home img {
+        width: 100% !important;
+    }
+
+    .intro {
+        gap: 15px;
+        padding-left: 20px;
+        padding-right: 20px;
+        align-items: center;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .intro .ola_eu {         
+        text-align: center;
+    }
+
+    .intro h1 {              
+        font-size: 32px !important;
+        text-align: center;
+    }
+
+    .intro h1 .henrique {
+        font-size: 32px !important;
+    }
+
+    .intro p {           
+        text-align: center;
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .botao_1 {             
+        align-self: center;
+        margin-bottom: 20px;
+    }
+
+    div.redeSocial {
+        justify-content: center;
+        max-width: 100%;
+        margin-top: 20px;
+    }
+
+    .container_home {
+        min-height: unset;
+    }
+}
+
+@media (min-width: 1920px) {
+    .container_home {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+
+    #HOME {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .speedyui-header .container {
+        max-width: 100%;
+        padding: 0 60px;
+    }
+
+    .speedyui-header ul.navbar-nav li.nav-item a.nav-link {
+        font-size: 1.4rem;
+    }
+
+    .logo {
+        width: 100px;
+    }
+
+    .speedyui-header .icon-wrapper svg {
+        width: 40px;
+        height: 40px;
+    }
+
+    .hero {
+        flex: 1;
+        padding-top: 120px;
+        padding-bottom: 0;
+        align-items: center;
+    }
+
+    .hero img {
+        width: 810px;
+    }
+
+    .intro h1 {
+        font-size: 100px;   
+    }
+
+    .intro h1 .henrique {
+        font-size: 100px;  
+    }
+
+    .intro .ola_eu {
+        font-size: 20px;   
+    }
+
+    .intro p {
+        font-size: 19px;    
+        max-width: 800px;
+        line-height: 30px;
+    }
+
+    .botao_1 {
+        width: 220px;
+        height: 55px;
+        font-size: 18px;  
+    }
+
+    div.redeSocial {
+        gap: 25px;
+        max-width: 300px;
+        padding-bottom: 10px; 
+    }
+
+    div.redeSocial a {
+        font-size: 22px;
+    }
+}
+
+@media (min-width: 2560px) {
+    .container_home {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+
+    #HOME {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .speedyui-header ul.navbar-nav li.nav-item a.nav-link {
+        font-size: 1.5rem;  
+    }
+
+    .hero {
+        flex: 1;
+        padding-top: 120px;
+        padding-bottom: 40px;
+        align-items: center;
+    }
+
+    .hero img {
+        width: 1240px;
+    }
+
+    .intro h1 {
+        font-size: 120px;
+    }
+
+    .intro h1 .henrique {   
+        font-size: 120px;
+    }
+
+    .intro .ola_eu {
+        font-size: 24px;
+    }
+
+    .intro p {
+        font-size: 23px;
+        max-width: 1000px;
+        line-height: 34px;
+    }
+
+    .botao_1 {
+        width: 260px;
+        height: 60px;
+        font-size: 18px;
+    }
+
+    div.redeSocial {
+        gap: 30px;
+        max-width: 300px;
+    }
+
+    div.redeSocial a {
+        font-size: 28px;
+    }
+}
+
+
+@media (min-width: 3200px) {
+    .container_home {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+
+    #HOME {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .speedyui-header ul.navbar-nav li.nav-item a.nav-link {
+        font-size: 2.1rem;
+        
+    }
+
+    .speedyui-header ul.navbar-nav li.nav-item {
+    margin: 0 4rem;
+    justify-content: space-between;
+}
+
+.speedyui-header .container {
+    max-width: 100%;
+    padding: 0 80px;
+}
+
+.speedyui-offcanvas .offcanvas.offcanvas-desktop {
+        --su-width: 800px;
+    }
+    .speedyui-offcanvas .offcanvas.offcanvas-desktop .offcanvas-body p {
+        font-size: 2.2rem;
+    }
+    .speedyui-offcanvas .offcanvas.offcanvas-desktop .contact-wrapper a {
+        font-size: 2rem;
+    }
+    .speedyui-offcanvas .offcanvas.offcanvas-desktop .contact-wrapper .contact-icon svg {
+        width: 48px;
+        height: 48px;
+    }
+    .logo_2 {
+        width: 180px;
+    }
+
+.logo {
+    width: 140px;
+}
+
+.speedyui-header .icon-wrapper svg {
+    width: 80px;
+    height: 80px;
+}
+
+    .hero {
+        flex: 1;
+        padding-top: 180px;
+        padding-bottom: 60px;
+        align-items: center;
+    }
+
+    .hero img {
+        width: 1700px;
+    }
+
+    .intro h1 {
+        font-size: 160px;
+    }
+
+    .intro h1 .henrique {
+        font-size: 160px;
+    }
+
+    .intro .ola_eu {
+        font-size: 32px;
+    }
+
+    .intro p {
+        font-size: 33px;
+        max-width: 1400px;
+        line-height: 45px;
+    }
+
+    .botao_1 {
+        width: 340px;
+        height: 75px;
+        font-size: 22px;
+    }
+
+    div.redeSocial {
+        gap: 50px;
+        max-width: 500px;
+    }
+
+    div.redeSocial a {
+        font-size: 38px;
+    }
+}

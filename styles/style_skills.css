@@ -1,0 +1,173 @@
+.container_skills {
+    margin: 0;
+    box-sizing: border-box;
+    background-color: #F8F8FF;
+    padding: 60px;
+    padding-bottom: 20px;
+}
+
+.caixa_skills{
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    box-sizing: border-box;
+    border-radius: 50px;
+    box-shadow: 0 0px 30px rgba(0,0,0,0.10);
+    padding: 20px;
+    overflow: hidden;
+}
+
+.caixa_skills h2 { 
+    margin: 40px;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    font-family: sans-serif;
+}
+
+.icones_maestria ul {   
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    align-items: flex-start;
+    list-style: none;
+    font-size: 45px;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.icones_maestria span {
+    font-family: sans-serif;
+    font-size: 25px;
+}
+
+.seçao_skl_1,
+.seçao_skl_2 {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    width: 45%;
+    box-sizing: border-box;
+}
+
+.barra {
+    width: 100%;
+    max-width: 100%;
+    display: block;
+    margin-top: 6px;
+    appearance: none;
+    -webkit-appearance: none;
+    height: 20px;
+    border-radius: 50px;
+    border: none;
+    background-color: #3a3a3a; 
+    overflow: hidden;
+}
+
+.barra::-webkit-progress-bar {
+    background-color: #3a3a3a;
+    border-radius: 50px;
+}
+
+.barra::-webkit-progress-value {
+    background-color: #00bcd4;
+    border-radius: 50px;
+}
+
+.barra::-moz-progress-bar {
+    background-color: #00bcd4;
+    border-radius: 50px;
+}
+
+@media (max-width: 800px) {  
+    .container_skills {
+        padding: 20px;
+        padding-bottom: 90px; 
+    }
+
+    .icones_maestria ul {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 30px;
+    }
+
+    .seçao_skl_1,
+    .seçao_skl_2 {
+        width: 100%;
+    }
+
+    h2{
+        font-size: 35px;
+    }
+}
+
+@media (min-width: 2560px) {
+    .container_skills {
+        padding: 100px;
+    }
+
+    .caixa_skills {
+        max-width: 90%;   
+        margin: 0 auto;       
+    }
+
+    .caixa_skills h2 {
+        font-size: 55px;
+        margin: 60px;
+    }
+
+    .icones_maestria ul {
+        font-size: 75px;
+        padding: 30px 60px;
+    }
+
+    .icones_maestria span {
+        font-size: 40px;
+    }
+
+    .barra {
+        height: 30px;
+    }
+
+    .seçao_skl_1,
+    .seçao_skl_2 {
+        gap: 60px;
+    }
+}
+
+@media (min-width: 3200px) {
+    .container_skills {
+        padding: 140px;
+    }
+
+    .caixa_skills {
+        max-width: 90%;
+        margin: 0 auto;
+    
+    }
+
+    .caixa_skills h2 {
+        font-size: 80px;
+        margin: 80px;
+    }
+
+    .icones_maestria ul {
+        font-size: 100px;
+        padding: 40px 80px;
+    }
+
+    .icones_maestria span {
+        font-size: 55px;
+    }
+
+    .barra {
+        height: 40px;
+    }
+
+    .seçao_skl_1,
+    .seçao_skl_2 {
+        gap: 80px;
+    }
+}

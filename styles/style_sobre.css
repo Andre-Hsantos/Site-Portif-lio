@@ -1,0 +1,200 @@
+.container_sobre{
+    padding: 60px;
+    margin: 0px;
+    box-sizing: border-box;
+    background-color: #F8F8FF;
+}
+
+#SOBRE{
+    padding-bottom: 20px;
+    padding-top: 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    gap: 40px;
+}
+
+.foto_sobre{
+    width: 35%; 
+    flex-shrink: 0;
+}
+
+.foto_sobre img{
+    width: 100%;
+    height: auto;
+}
+
+.texto_sobre{
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    font-family: sans-serif;
+}
+
+.texto_sobre h3{
+    font-size: 28px;
+    color: #3e4454;
+    margin: 40px;
+    margin-left: 0px;
+}   
+
+.texto_sobre p{
+    line-height: 25px;
+    font-size: 13px; 
+    color: #3e4454;
+    text-justify: inter-word;
+    text-align: justify;
+}
+
+.botao_audio{
+    display: flex;
+    gap: 40px;              
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;       
+    height: auto;    
+}       
+
+.botao_2{
+    width: 160px;
+    height: 40px;
+    cursor: pointer;
+    background-color: #3e4356;
+    color: white;
+    font-weight: 500;
+    font-size: 14px;
+    border: 2px solid transparent;
+    letter-spacing: 1.5px;
+    transition: 0.8s;
+}
+
+.botao_2:hover{
+    background-color: rgb(225, 229, 241);
+    transition: 0.8s;
+    border: 2px solid;
+    color: black;
+}
+
+@media (max-width: 768px) {
+    .container_sobre {
+        padding: 30px 20px;
+    }
+
+    #SOBRE {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .foto_sobre {
+         width: 70%;   
+        max-width: 300px;  
+    }
+
+    .texto_sobre {
+        width: 100%;
+        h3{
+            font-size: 35px;
+            text-align: center;
+        }
+        p{
+            font-size: 16px;
+        }
+        
+    }
+
+    .botao_audio {
+        padding-top: 20px;
+        justify-content: space-around;
+        gap: 20px;
+    }
+}
+
+@media (min-width: 1920px) {
+    .container_sobre {
+        padding: 80px;
+    }
+
+    .foto_sobre {
+        width: 38%;
+    }
+
+    .texto_sobre h3 {
+        font-size: 42px;
+    }
+
+    .texto_sobre p {
+        font-size: 20px;
+        line-height: 35px;
+    }
+
+    .botao_2 {
+        width: 220px;
+        height: 55px;
+        font-size: 18px;
+    }
+
+    .audio{
+        max-width: 500px;
+        
+    }
+}
+
+@media (min-width: 2560px) {
+    .container_sobre {
+        padding: 100px;
+    }
+
+    .foto_sobre {
+        width: 38%;
+    }
+
+    .texto_sobre h3 {
+        font-size: 55px;
+    }
+
+    .texto_sobre p {
+        font-size: 26px;
+        line-height: 44px;
+    }
+
+    .botao_2 {
+        width: 280px;
+        height: 65px;
+        font-size: 22px;
+    }
+
+    .audio{
+        width: 400px;
+    }
+}
+
+@media (min-width: 3200px) {
+    .container_sobre {
+        padding: 140px;
+    }
+
+    .foto_sobre {
+        width: 38%;
+    }
+
+    .texto_sobre h3 {
+        font-size: 80px;
+        margin-bottom: 60px;
+    }
+
+    .texto_sobre p {
+        font-size: 36px;
+        line-height: 60px;
+    }
+
+    .botao_2 {
+        width: 380px;
+        height: 85px;
+        font-size: 28px;
+    }
+
+    .audio {
+        width: 500px;
+    }
+}
